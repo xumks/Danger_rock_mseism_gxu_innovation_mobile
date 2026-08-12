@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_monitor"
+        android:icon="@drawable/drawable_icon_analysis_selector"
+        android:title="@string/title_monitor">
+    </item>
+
+    <item
+        android:id="@+id/navigation_account"
+        android:icon="@drawable/drawable_icon_account_selector"
+        android:title="@string/title_account" />
+
+</menu>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">西大危岩微震监测系统</string>
+    <string name="title_monitor">监测</string>
+    <string name="title_account">账号</string>
+
+    <!-- 个人账号信息页面 -->
+    <string name="fragment_account_item_account_and_security">账号与安全</string>
+    <string name="fragment_account_item_download">数据下载</string>
+    <string name="fragment_account_item_message">消息</string>
+    <string name="fragment_account_item_general">通用</string>
+    <string name="fragment_account_item_help">帮助</string>
+    <string name="fragment_account_item_about">关于西大智慧</string>
+    <string name="logout">退出登录</string>
+
+    <!-- Login页面字符串 -->
+    <string name="activity_login_main_username_hint">用户名/手机/邮箱</string>
+    <string name="activity_login_main_password_hint">请输入密码</string>
+    <string name="activity_login_main_login_button_text">登录</string>
+    <string name="activity_login_main_forget_psw_button_text"><u>忘记密码</u>？</string>
+    <string name="activity_login_main_register_button_text">注册</string>
+    <string name="activity_login_main_no_username">用户名不能为空</string>
+    <string name="activity_login_main_no_password">密码不能为空 </string>
+</resources>

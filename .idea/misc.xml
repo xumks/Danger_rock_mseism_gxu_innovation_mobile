@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/gxu_innovation/Mseism_gxu_innovation_mobile-main/app/src/main/res/drawable/drawable_button_circle_yellow_selector.xml" value="0.2985" />
+        <entry key="..\:/gxu_innovation/Mseism_gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_analysis_countrockcrackenergy_activity.xml" value="0.358695652173913" />
+        <entry key="..\:/gxu_innovation/Mseism_gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_analysis_main.xml" value="0.358695652173913" />
+        <entry key="..\:/gxu_innovation/Mseism_gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_wave_list_main.xml" value="0.3026041666666667" />
+        <entry key="..\:/study/gxu_innovation/Mseism_gxu_innovation_mobile-main/app/src/main/res/layout/fragment_monitor_main.xml" value="0.18614130434782608" />
+        <entry key="..\:/study/gxu_innovation_mobile-main/app/src/main/res/layout/activity_login_main.xml" value="0.12335359675785208" />
+        <entry key="..\:/study/gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_alert_list_main.xml" value="0.13179347826086957" />
+        <entry key="..\:/study/gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_wave_list_item.xml" value="0.1802536231884058" />
+        <entry key="..\:/study/gxu_innovation_mobile-main/app/src/main/res/layout/activity_mseism_wave_list_main.xml" value="0.18432971014492755" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

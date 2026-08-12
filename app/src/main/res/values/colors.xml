@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#03A9F4</color>
+    <color name="White">#ffffff</color>
+    <color name="Black">#000000</color>
+    <color name="Gainsboro">#F0FFFF</color>
+    <!-- 常用颜色快捷设置 -->
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_black">#333333</color>
+    <color name="color_white_90">#E6FFFFFF</color>
+    <color name="color_white_80">#CCFFFFFF</color>
+    <color name="color_white_70">#B3FFFFFF</color>
+    <color name="color_white_60">#99FFFFFF</color>
+    <color name="color_white_50">#80FFFFFF</color>
+    <color name="color_light_gray">#F5F5F5</color>
+    <color name="color_light_red">#F44336</color>
+
+    <!-- 子菜单选项卡背景颜色 -->
+    <color name="bottom_navigation_submenu_text_background_color">#FFFFFF</color>
+    <color name="bottom_navigation_submenu_text_background_pressed_color">#DDDDDD</color>
+    <color name="bottom_navigation_submenu_text_color">#515151</color>
+
+    <!-- 底部导航栏颜色 -->
+    <color name="bottom_navigation_menu_text_color">#03A9F4</color>
+    <color name="bottom_navigation_menu_unselected_text_color">#d8d8d8</color>
+
+    <!-- 公共图表设置 -->
+    <color name="common_item_graph_main_background">#C9DAEE</color>
+    <color name="common_item_graph_item_background">#9DBFDD</color>
+    <color name="common_sub_header_light_blue">#4D2196F3</color>
+    <color name="common_sub_header_dark_blue">#5B9BD5</color>
+
+    <!-- Login页面颜色相关设置 -->
+    <color name="activity_login_forget_psw_color">#8A8A8A</color>
+    <color name="activity_register_main_captcha_button_normal_color">#03A9F4</color>
+    <color name="activity_register_main_captcha_button_disable_color">#D6D6D6</color>
+</resources>

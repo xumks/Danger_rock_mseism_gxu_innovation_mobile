@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_login_main_root_container"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/activity_login_main_iv"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/icon_login_background"
+                tools:ignore="ContentDescription" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:orientation="horizontal"
+            android:paddingEnd="20dp"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:paddingStart="20dp">
+
+            <EditText
+                android:id="@+id/activity_login_main_username_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="no"
+                android:drawablePadding="10dp"
+                android:drawableStart="@mipmap/ic_user_gray_48px"
+                android:hint="@string/activity_login_main_username_hint"
+                android:inputType="textPersonName"
+                android:maxLines="1"
+                android:paddingBottom="20dp"
+                android:textColorHighlight="#FFEE58"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:paddingEnd="20dp"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:paddingStart="20dp">
+
+            <EditText
+                android:id="@+id/activity_login_main_password_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="no"
+                android:drawablePadding="10dp"
+                android:drawableStart="@mipmap/ic_password_gray_48px"
+                android:hint="@string/activity_login_main_password_hint"
+                android:inputType="textPassword"
+                android:maxLines="1"
+                android:paddingBottom="20dp"
+                android:textSize="20sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true">
+
+        <Button
+            android:id="@+id/activity_login_main_login_btn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/drawable_button_circle_blue_selector"
+            android:text="@string/activity_login_main_login_button_text"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.1"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"/>
+
+        <Button
+            android:id="@+id/activity_login_main_register_btn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginEnd="20dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/drawable_button_circle_shallow_blue_selector"
+            android:letterSpacing="0.1"
+            android:text="@string/activity_login_main_register_button_text"
+            android:textColor="#03A9F4"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/activity_login_main_findpsw_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@null"
+            android:text="@string/activity_login_main_forget_psw_button_text"
+            android:textSize="16sp"
+            android:textColor="@color/activity_login_forget_psw_color"
+            android:letterSpacing="0.0"/>
+
+        <Button
+            android:id="@+id/activity_login_main_test_btn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/drawable_button_circle_blue_selector"
+            android:text="测试按钮(仅用于快速进入主页，正式版将移除)"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.1"
+            android:visibility="gone"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"/>
+    </LinearLayout>
+
+
+</RelativeLayout>

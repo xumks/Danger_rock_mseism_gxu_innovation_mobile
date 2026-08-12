@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/activity_mseism_wave_list_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+    <Button
+        android:id="@+id/productname"
+        android:text="产品名称"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"></Button>
+
+    <Button
+        android:id="@+id/show_mode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="详细显示"
+        />
+
+        <TextView
+            android:alpha="0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+
+        <Button
+            android:id="@+id/search_wave"
+            android:text="查询波形"
+            android:background="@color/Gainsboro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"></Button>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+    <Button
+        android:id="@+id/waveStartTime"
+        android:text="2020.01.01.00.00.00"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"></Button>
+
+        <TextView
+            android:text="至"
+            android:textSize="20sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"></TextView>
+    <Button
+        android:id="@+id/waveEndTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"></Button>
+
+
+    </LinearLayout>
+
+
+    <HorizontalScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/activity_mseism_list_main_rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+</HorizontalScrollView>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/ib_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:visibility="visible"
+        android:src="@mipmap/top"
+        app:backgroundTint="@android:color/white"
+        >
+    </com.google.android.material.floatingactionbutton.FloatingActionButton>
+
+
+</RelativeLayout>
